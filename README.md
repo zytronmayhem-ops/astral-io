@@ -1,2 +1,2 @@
 # astral-io
-My Astral.io game
+The official Astral.io sandbox game
